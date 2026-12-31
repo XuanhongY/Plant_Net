@@ -12,9 +12,13 @@
 
 将供电、主控、串口屏接口和 RS-485 收发电路集成到一块四层 PCB 上。左侧三组接线端子共用一条 RS-485 总线，右侧连接串口屏和 USB-C 调试线。
 
-| 3D 渲染 | PCB 布局与走线 |
+| 焊接实物 | 3D 渲染 |
 |:---:|:---:|
-| [![第二代采集板 3D 渲染](docs/hardware/v2/board-3d.webp)](docs/hardware/v2/board-3d.webp) | [![四层 PCB 布局](docs/hardware/v2/layout.webp)](docs/hardware/v2/layout.webp) |
+| [![ESP32-S3 采集板正面实拍](docs/hardware/v2/assembled.webp)](docs/hardware/v2/assembled.webp) | [![第二代采集板 3D 渲染](docs/hardware/v2/board-3d.webp)](docs/hardware/v2/board-3d.webp) |
+
+实物板左侧已焊接两组 RS-485 端子，第三组（CN7）预留焊位。主控模组两侧保留 GPIO 扩展孔，便于后续接入外设。
+
+[查看四层 PCB 布局与走线](docs/hardware/v2/layout.webp)
 
 **原理图** · [01 电源与 12 V 转 5 V 降压](docs/hardware/v2/power.webp) · [02 ESP32-S3 主控、下载电路与串口屏](docs/hardware/v2/esp32-s3.webp) · [03 RS-485 收发、终端匹配与防护](docs/hardware/v2/rs485.webp)
 
