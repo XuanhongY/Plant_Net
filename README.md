@@ -1,5 +1,13 @@
 # Plant_Net —— 植物生长环境监测系统
 
+<!-- portfolio-demo -->
+## 实机演示 · 从采集板到触摸屏
+
+[![采集板与触摸屏实时读数](docs/demo/preview.gif)](docs/demo/demo.mp4)
+
+[查看完整演示（34 秒，静音）](docs/demo/demo.mp4) · 查看传感器接线、采集板和现场终端，切换页面读取温湿度等环境数据。
+
+
 STM32 采集温湿度/光照 + ESP32-CAM 图像监控 + Flask/MySQL 服务器，局域网绑定运行、可远程访问（cpolar）。
 
 ## 目录（三区 + 共享）
