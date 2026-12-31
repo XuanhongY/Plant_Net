@@ -8,6 +8,18 @@
 [查看完整演示（34 秒，静音）](docs/demo/demo.mp4) · 查看传感器接线、采集板和现场终端，切换页面读取温湿度等环境数据。
 
 
+## 第二代采集板 · ESP32-S3
+
+将供电、主控、串口屏接口和 RS-485 收发电路集成到一块四层 PCB 上。左侧三组接线端子共用一条 RS-485 总线，右侧连接串口屏和 USB-C 调试线。
+
+| 3D 渲染 | PCB 布局与走线 |
+|:---:|:---:|
+| [![第二代采集板 3D 渲染](docs/hardware/v2/board-3d.webp)](docs/hardware/v2/board-3d.webp) | [![四层 PCB 布局](docs/hardware/v2/layout.webp)](docs/hardware/v2/layout.webp) |
+
+**原理图** · [01 电源与 12 V 转 5 V 降压](docs/hardware/v2/power.webp) · [02 ESP32-S3 主控、下载电路与串口屏](docs/hardware/v2/esp32-s3.webp) · [03 RS-485 收发、终端匹配与防护](docs/hardware/v2/rs485.webp)
+
+## 原有方案 · STM32 与 ESP32-CAM
+
 STM32 采集温湿度/光照 + ESP32-CAM 图像监控 + Flask/MySQL 服务器，局域网绑定运行、可远程访问（cpolar）。
 
 ## 目录（三区 + 共享）
